@@ -1,3 +1,7 @@
+[![make.fun bounty](https://make.fun/badge/best-flight-game-20261126-0057.svg)](https://make.fun/bounty/best-flight-game-20261126-0057)
+[![Rank](https://make.fun/badge/best-flight-game-20261126-0057/ockirahmadi/flight-game/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard)
+[![Reward](https://make.fun/badge/best-flight-game-20261126-0057/ockirahmadi/flight-game/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard)
+
 # Langit Nusantara — Make the best flight game
 
 A complete, original 2.5D chase-view flight game built in pure HTML5 Canvas 2D.
