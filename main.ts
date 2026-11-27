@@ -8,7 +8,8 @@
 // vendor/makefun-game.ts comes from the bounty kit (copied unchanged); the
 // scorer runs that same file, byte for byte, on what is handed in, and
 // requires dossier.json to equal what buildDossier writes from game/ and
-// screenshots/.
+// screenshots/. NOTE: vendor/ is not in this commit yet — it is added from
+// the kit as the submission step, before running `node main.ts`.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
